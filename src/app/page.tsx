@@ -225,7 +225,12 @@ export default function HomePage() {
             <ul className="mt-4 space-y-3 text-sm text-slate-700">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B45309]" aria-hidden="true" />
-                <span>{CHAMBER_INFO.address[lang]}</span>
+                <div className="space-y-1">
+                  <p>{CHAMBER_INFO.address[lang]}</p>
+                  <p className="text-xs text-slate-500">
+                    {CHAMBER_INFO.secondaryAddress[lang]}
+                  </p>
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-[#B45309]" aria-hidden="true" />

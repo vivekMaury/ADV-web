@@ -51,6 +51,16 @@ export default function ContactPage() {
               </div>
 
               <div className="flex items-start gap-3">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B45309]" aria-hidden="true" />
+                <div>
+                  <dt className="font-semibold text-[#0F172A]">
+                    {lang === "en" ? "Residential / Office Address" : "आवास / कार्यालय पता"}
+                  </dt>
+                  <dd className="mt-0.5">{CHAMBER_INFO.secondaryAddress[lang]}</dd>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#B45309]" aria-hidden="true" />
                 <div>
                   <dt className="font-semibold text-[#0F172A]">

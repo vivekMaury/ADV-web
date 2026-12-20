@@ -47,6 +47,10 @@ export const CHAMBER_INFO = {
     en: "Ch. No. 15, Old Building, High Court, Allahabad",
     hi: "चैंबर सं. 15, पुराना भवन, उच्च न्यायालय, इलाहाबाद",
   },
+  secondaryAddress: {
+    en: "HIG 13, Devprayag Colony, Jhakawa, Prayagraj – 211012",
+    hi: "एच.आई.जी. 13, देवप्रयाग कॉलोनी, झकवा, प्रयागराज – 211012",
+  },
   phones: ["7355167548", "9794898705"],
   email: "ashutoshshuklabhu2017@gmail.com",
   hours: {

@@ -24,6 +24,9 @@ export function Footer() {
             <p className="text-sm leading-relaxed text-slate-300">
               {CHAMBER_INFO.shortAddress[lang]}
             </p>
+            <p className="text-xs leading-relaxed text-slate-400">
+              {CHAMBER_INFO.secondaryAddress[lang]}
+            </p>
             <p className="text-sm text-slate-400">
               <a
                 href={`tel:${CHAMBER_INFO.phones[0]}`}
