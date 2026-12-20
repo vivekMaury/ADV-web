@@ -26,24 +26,28 @@ export default function HomePage() {
         />
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 sm:px-6 md:grid-cols-12 md:py-20">
           <div className="relative z-10 space-y-5 md:col-span-7">
-            <p className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/70 px-3.5 py-1 text-xs font-medium tracking-wider text-[#F59E0B] uppercase">
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#B45309]/40 bg-slate-900/80 px-3.5 py-1 text-[11px] font-semibold tracking-wider text-[#F59E0B] uppercase">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#F59E0B]" aria-hidden="true" />
               {CHAMBER_INFO.court[lang]}
             </p>
-            <h1 className="font-serif text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
-              {CHAMBER_INFO.name[lang]}
-            </h1>
-            <p className="font-serif text-lg italic tracking-wide text-[#F59E0B] sm:text-xl">
-              {CHAMBER_INFO.tagline[lang]}
-            </p>
-            <p className="max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            <div>
+              <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
+                {CHAMBER_INFO.name[lang]}
+              </h1>
+              <p className="mt-1 font-serif text-base italic tracking-wide text-[#F59E0B] sm:text-lg">
+                {CHAMBER_INFO.tagline[lang]}
+              </p>
+              <div className="mt-3 h-[2px] w-14 bg-[#B45309]/80" aria-hidden="true" />
+            </div>
+            <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
               {lang === "en"
                 ? "Digital chambers directory of Advocate Ashutosh Kumar Shukla and associates practicing before the High Court of Judicature at Allahabad."
                 : "उच्च न्यायालय, इलाहाबाद के समक्ष विधि व्यवसाय करने वाले अधिवक्ता आशुतोष कुमार शुक्ला एवं सहयोगियों का सूचनात्मक चैंबर विवरण।"}
             </p>
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 href="/advocates"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#B45309] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#D97706]"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#B45309] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#D97706]"
               >
                 <span>
                   {lang === "en" ? "View Advocates" : "अधिवक्ता विवरण"}
@@ -58,10 +62,22 @@ export default function HomePage() {
                   {lang === "en" ? "Allahabad HC Portals" : "इलाहाबाद उ.न्या. पोर्टल"}
                 </span>
               </Link>
+              <a
+                href={`tel:${CHAMBER_INFO.phones[0]}`}
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/40 px-4 py-2.5 text-sm font-medium text-slate-200 transition hover:border-[#B45309]/70 hover:text-white"
+              >
+                <Phone className="h-3.5 w-3.5 text-[#F59E0B]" aria-hidden="true" />
+                <span>{CHAMBER_INFO.phones[0]}</span>
+              </a>
             </div>
-            <p className="pt-1 text-xs text-slate-400">
-              {CHAMBER_INFO.shortAddress[lang]}
-            </p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-slate-800/80 pt-3 text-xs text-slate-400">
+              <span className="inline-flex items-center gap-1.5">
+                <MapPin className="h-3.5 w-3.5 text-[#B45309]" aria-hidden="true" />
+                {CHAMBER_INFO.shortAddress[lang]}
+              </span>
+              <span>·</span>
+              <span>{CHAMBER_INFO.hours[lang]}</span>
+            </div>
           </div>
 
           <div className="relative md:col-span-5">

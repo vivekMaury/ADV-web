@@ -132,7 +132,7 @@ function ScalesSculpture({
       rotationIntensity={reducedMotion ? 0 : 0.12}
       floatIntensity={reducedMotion ? 0 : 0.28}
     >
-      <group ref={groupRef} position={[0, 0.08, 0]} scale={0.86}>
+      <group ref={groupRef} position={[0, 0.14, 0]} scale={0.82}>
         {/* Frosted Glass Pedestal Base */}
         <mesh position={[0, -1.55, 0]}>
           <cylinderGeometry args={[1.05, 1.22, 0.22, 48]} />

@@ -36,14 +36,14 @@ export function Header() {
           href="/"
           className="group flex items-center gap-3 focus:outline-none"
         >
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#D97706] transition-transform duration-200 group-hover:scale-105">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#F59E0B] shadow-xs ring-1 ring-[#B45309]/30 transition-transform duration-200 group-hover:scale-105">
             <Scale className="h-4 w-4" aria-hidden="true" />
           </div>
-          <div className="leading-tight">
-            <span className="block font-serif text-base font-semibold tracking-tight text-[#0F172A] sm:text-lg">
+          <div className="leading-none">
+            <span className="block font-serif text-[17px] font-bold tracking-tight text-[#0F172A] sm:text-xl">
               {CHAMBER_INFO.name[lang]}
             </span>
-            <span className="block text-[11px] font-medium tracking-wide text-slate-600">
+            <span className="mt-1 block text-[10px] font-semibold uppercase tracking-[0.09em] text-[#B45309] sm:text-[11px]">
               {CHAMBER_INFO.shortCourt[lang]}
             </span>
           </div>
