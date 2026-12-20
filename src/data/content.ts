@@ -31,6 +31,10 @@ export const CHAMBER_INFO = {
     en: "Sewa Legal Solutions",
     hi: "सेवा लीगल सॉल्यूशंस",
   },
+  tagline: {
+    en: "Serving you with excellence",
+    hi: "उत्कृष्टता के साथ आपकी सेवा में",
+  },
   court: {
     en: "High Court of Judicature at Allahabad",
     hi: "उच्च न्यायालय, इलाहाबाद",
@@ -86,7 +90,7 @@ export const ADVOCATES: AdvocateProfile[] = [
       en: "Enrolment No. & Roll No. to be confirmed prior to public launch",
       hi: "नामांकन संख्या एवं रोल नंबर प्रकाशन से पूर्व सत्यापित किया जाएगा",
     },
-    degrees: "B.A., LL.B. (Banaras Hindu University)",
+    degrees: "B.Sc., LL.B. (Deen Dayal Upadhyaya Gorakhpur University)",
     languages: {
       en: "English, Hindi",
       hi: "अंग्रेजी, हिंदी",
@@ -94,34 +98,6 @@ export const ADVOCATES: AdvocateProfile[] = [
     focus: {
       en: "Constitutional Writs, Civil, Service, and Criminal Practice before the High Court of Judicature at Allahabad.",
       hi: "उच्च न्यायालय, इलाहाबाद के समक्ष संवैधानिक रिट, दीवानी, सेवा एवं आपराधिक मामलों का संचालन।",
-    },
-  },
-  {
-    id: "ankit-kumar-dubey",
-    name: {
-      en: "Ankit Kumar Dubey",
-      hi: "अंकित कुमार दुबे",
-    },
-    designation: {
-      en: "Advocate, High Court of Judicature at Allahabad",
-      hi: "अधिवक्ता, उच्च न्यायालय, इलाहाबाद",
-    },
-    barCouncil: {
-      en: "Bar Council of Uttar Pradesh",
-      hi: "बार काउंसिल ऑफ उत्तर प्रदेश",
-    },
-    enrolmentNote: {
-      en: "Enrolment No. & Roll No. to be confirmed prior to public launch",
-      hi: "नामांकन संख्या एवं रोल नंबर प्रकाशन से पूर्व सत्यापित किया जाएगा",
-    },
-    degrees: "LL.B.",
-    languages: {
-      en: "English, Hindi",
-      hi: "अंग्रेजी, हिंदी",
-    },
-    focus: {
-      en: "Civil Litigation, Appellate Matters, and High Court Procedural Filings.",
-      hi: "दीवानी वाद, अपीलीय मामले एवं उच्च न्यायालय प्रक्रियात्मक याचिकाएं।",
     },
   },
   {
@@ -153,10 +129,10 @@ export const ADVOCATES: AdvocateProfile[] = [
     },
   },
   {
-    id: "digvijay-nath-tiwari",
+    id: "vicky-yadav",
     name: {
-      en: "Digvijay Nath Tiwari",
-      hi: "दिग्विजय नाथ तिवारी",
+      en: "Vicky Yadav",
+      hi: "विक्की यादव",
     },
     designation: {
       en: "Advocate, High Court of Judicature at Allahabad",
@@ -170,14 +146,42 @@ export const ADVOCATES: AdvocateProfile[] = [
       en: "Enrolment No. & Roll No. to be confirmed prior to public launch",
       hi: "नामांकन संख्या एवं रोल नंबर प्रकाशन से पूर्व सत्यापित किया जाएगा",
     },
-    degrees: "LL.B.",
+    degrees: "B.A., LL.B.",
     languages: {
       en: "English, Hindi",
       hi: "अंग्रेजी, हिंदी",
     },
     focus: {
-      en: "Criminal Appeals, Bail Applications, Revenue, and Statutory Proceedings.",
-      hi: "आपराधिक अपील, जमानत आवेदन, राजस्व एवं सांविधिक कार्यवाहियां।",
+      en: "High Court Litigation, Civil, Criminal, and Statutory Proceedings.",
+      hi: "उच्च न्यायालय वाद, दीवानी, आपराधिक एवं सांविधिक कार्यवाहियां।",
+    },
+  },
+  {
+    id: "kritika-sinha",
+    name: {
+      en: "Kritika Sinha",
+      hi: "कृतिका सिन्हा",
+    },
+    designation: {
+      en: "Advocate, High Court of Judicature at Allahabad",
+      hi: "अधिवक्ता, उच्च न्यायालय, इलाहाबाद",
+    },
+    barCouncil: {
+      en: "Bar Council of Uttar Pradesh",
+      hi: "बार काउंसिल ऑफ उत्तर प्रदेश",
+    },
+    enrolmentNote: {
+      en: "Enrolment No. & Roll No. to be confirmed prior to public launch",
+      hi: "नामांकन संख्या एवं रोल नंबर प्रकाशन से पूर्व सत्यापित किया जाएगा",
+    },
+    degrees: "B.Com., LL.B.",
+    languages: {
+      en: "English, Hindi",
+      hi: "अंग्रेजी, हिंदी",
+    },
+    focus: {
+      en: "Civil, Commercial, Service, and Writ Matters before the High Court.",
+      hi: "उच्च न्यायालय के समक्ष दीवानी, वाणिज्यिक, सेवा एवं रिट मामले।",
     },
   },
 ];

@@ -32,6 +32,9 @@ export default function HomePage() {
             <h1 className="font-serif text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
               {CHAMBER_INFO.name[lang]}
             </h1>
+            <p className="font-serif text-lg italic tracking-wide text-[#F59E0B] sm:text-xl">
+              {CHAMBER_INFO.tagline[lang]}
+            </p>
             <p className="max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
               {lang === "en"
                 ? "Digital chambers directory of Advocate Ashutosh Kumar Shukla and associates practicing before the High Court of Judicature at Allahabad."

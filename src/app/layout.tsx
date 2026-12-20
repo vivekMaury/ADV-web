@@ -57,9 +57,9 @@ const legalServiceJsonLd = {
   email: "ashutoshshuklabhu2017@gmail.com",
   attorney: [
     { "@type": "Person", name: "Ashutosh Kumar Shukla" },
-    { "@type": "Person", name: "Ankit Kumar Dubey" },
     { "@type": "Person", name: "Kshama Tripathi" },
-    { "@type": "Person", name: "Digvijay Nath Tiwari" },
+    { "@type": "Person", name: "Vicky Yadav" },
+    { "@type": "Person", name: "Kritika Sinha" },
   ],
 };
 
