@@ -6,7 +6,6 @@ const nextConfig: NextConfig = {
   ...(isGitHubPages
     ? {
         output: "export",
-        basePath: "/ADV-web",
         images: { unoptimized: true },
       }
     : {
