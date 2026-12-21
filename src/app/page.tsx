@@ -24,7 +24,7 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(30,58,138,0.45),transparent_60%)]"
           aria-hidden="true"
         />
-        <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 sm:px-6 md:grid-cols-12 md:py-20">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 pt-6 pb-10 sm:px-6 sm:py-14 md:grid-cols-12 md:py-20">
           <div className="relative z-10 space-y-5 md:col-span-7">
             <p className="inline-flex items-center gap-2 rounded-full border border-[#B45309]/40 bg-slate-900/80 px-3.5 py-1 text-[11px] font-semibold tracking-wider text-[#F59E0B] uppercase">
               <span className="h-1.5 w-1.5 rounded-full bg-[#F59E0B]" aria-hidden="true" />

@@ -46,7 +46,11 @@ export default function ContactPage() {
                   <dt className="font-semibold text-[#0F172A]">
                     {lang === "en" ? "Chamber Address" : "चैंबर पता"}
                   </dt>
-                  <dd className="mt-0.5">{CHAMBER_INFO.address[lang]}</dd>
+                  <dd className="mt-0.5">
+                    <address className="not-italic">
+                      {CHAMBER_INFO.address[lang]}
+                    </address>
+                  </dd>
                 </div>
               </div>
 
@@ -56,7 +60,11 @@ export default function ContactPage() {
                   <dt className="font-semibold text-[#0F172A]">
                     {lang === "en" ? "Residential / Office Address" : "आवास / कार्यालय पता"}
                   </dt>
-                  <dd className="mt-0.5">{CHAMBER_INFO.secondaryAddress[lang]}</dd>
+                  <dd className="mt-0.5">
+                    <address className="not-italic">
+                      {CHAMBER_INFO.secondaryAddress[lang]}
+                    </address>
+                  </dd>
                 </div>
               </div>
 

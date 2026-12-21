@@ -82,6 +82,20 @@ export default function PracticePage() {
           );
         })}
       </RevealSection>
+
+      {/* SEO / GEO / AEO Factual Jurisdiction Note */}
+      <RevealSection className="mt-10 rounded-xl border border-slate-200 bg-white p-6">
+        <h2 className="font-serif text-xl font-semibold text-[#0F172A]">
+          {lang === "en"
+            ? "Territorial Jurisdiction — High Court of Judicature at Allahabad (Prayagraj)"
+            : "प्रादेशिक क्षेत्राधिकार — उच्च न्यायालय, इलाहाबाद (प्रयागराज)"}
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          {lang === "en"
+            ? "All matters listed above are handled from Chamber No. 15, Old Building, High Court of Judicature at Allahabad, Prayagraj, Uttar Pradesh, in accordance with applicable statutory procedures and High Court Rules."
+            : "उपरोक्त सभी मामलों का संचालन चैंबर संख्या 15, पुराना भवन, उच्च न्यायालय इलाहाबाद, प्रयागराज, उत्तर प्रदेश से लागू सांविधिक प्रक्रियाओं एवं उच्च न्यायालय नियमों के अनुरूप किया जाता है।"}
+        </p>
+      </RevealSection>
     </div>
   );
 }

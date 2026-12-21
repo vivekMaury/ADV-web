@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ExternalLink, Scale } from "lucide-react";
+import { ExternalLink, Home, MapPin, Scale } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { CHAMBER_INFO, COURT_UTILITIES } from "@/data/content";
 
@@ -21,11 +21,13 @@ export function Footer() {
                 {CHAMBER_INFO.name[lang]}
               </h2>
             </div>
-            <p className="text-sm leading-relaxed text-slate-300">
-              {CHAMBER_INFO.shortAddress[lang]}
+            <p className="flex items-start gap-2 text-sm leading-relaxed text-slate-300">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]" aria-hidden="true" />
+              <span>{CHAMBER_INFO.shortAddress[lang]}</span>
             </p>
-            <p className="text-xs leading-relaxed text-slate-400">
-              {CHAMBER_INFO.secondaryAddress[lang]}
+            <p className="flex items-start gap-2 text-xs leading-relaxed text-slate-400">
+              <Home className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#D97706]" aria-hidden="true" />
+              <span>{CHAMBER_INFO.secondaryAddress[lang]}</span>
             </p>
             <p className="text-sm text-slate-400">
               <a
