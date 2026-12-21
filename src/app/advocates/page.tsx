@@ -32,12 +32,12 @@ export default function AdvocatesPage() {
               <div>
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-4">
-                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-slate-100 font-serif text-xl font-semibold text-[#0F172A] grayscale transition duration-300 group-hover:bg-[#0F172A] group-hover:text-[#F59E0B] group-hover:grayscale-0">
-                      {adv.name.en
-                        .split(" ")
-                        .slice(0, 2)
-                        .map((part) => part[0])
-                        .join("")}
+                    <div className="h-20 w-16 shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-[#0F172A]">
+                      <img
+                        src={adv.image}
+                        alt={adv.name[lang]}
+                        className="h-full w-full object-cover grayscale transition duration-300 group-hover:grayscale-0"
+                      />
                     </div>
                     <div>
                       <h2 className="font-serif text-xl font-semibold text-[#0F172A]">

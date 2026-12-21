@@ -2,6 +2,7 @@ export type Language = "en" | "hi";
 
 export interface AdvocateProfile {
   id: string;
+  image: string;
   name: { en: string; hi: string };
   designation: { en: string; hi: string };
   barCouncil: { en: string; hi: string };
@@ -74,6 +75,7 @@ export const NAV_LINKS = [
 export const ADVOCATES: AdvocateProfile[] = [
   {
     id: "ashutosh-kumar-shukla",
+    image: "/advocates/ashutosh-kumar-shukla.svg",
     name: {
       en: "Ashutosh Kumar Shukla",
       hi: "आशुतोष कुमार शुक्ला",
@@ -102,6 +104,7 @@ export const ADVOCATES: AdvocateProfile[] = [
   },
   {
     id: "kshama-tripathi",
+    image: "/advocates/kshama-tripathi.svg",
     name: {
       en: "Kshama Tripathi",
       hi: "क्षमा त्रिपाठी",
@@ -130,6 +133,7 @@ export const ADVOCATES: AdvocateProfile[] = [
   },
   {
     id: "vicky-yadav",
+    image: "/advocates/vicky-yadav.svg",
     name: {
       en: "Vicky Yadav",
       hi: "विक्की यादव",
@@ -158,6 +162,7 @@ export const ADVOCATES: AdvocateProfile[] = [
   },
   {
     id: "kritika-sinha",
+    image: "/advocates/kritika-sinha.svg",
     name: {
       en: "Kritika Sinha",
       hi: "कृतिका सिन्हा",

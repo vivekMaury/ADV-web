@@ -91,7 +91,7 @@ export default function HomePage() {
         <RevealSection className="grid gap-8 border-b border-slate-200 pb-12 md:grid-cols-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">
-              {lang === "en" ? "01 / Chambers" : "01 / चैंबर"}
+              {lang === "en" ? "Chambers" : "चैंबर"}
             </p>
             <h2 className="mt-2 font-serif text-2xl font-semibold text-[#0F172A]">
               {lang === "en"
@@ -118,7 +118,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">
-                {lang === "en" ? "02 / Counsel" : "02 / अधिवक्तागण"}
+                {lang === "en" ? "Counsel" : "अधिवक्तागण"}
               </p>
               <h2 className="mt-1 font-serif text-2xl font-semibold text-[#0F172A] sm:text-3xl">
                 {lang === "en" ? "Chamber Advocates" : "चैंबर के अधिवक्ता"}
@@ -137,24 +137,26 @@ export default function HomePage() {
             {ADVOCATES.map((adv) => (
               <div
                 key={adv.id}
-                className="rounded-xl border border-slate-200 bg-white p-5 transition hover:border-slate-300 hover:shadow-sm"
+                className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-slate-300 hover:shadow-sm"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#0F172A] font-serif text-lg font-semibold text-[#F59E0B]">
-                  {adv.name.en
-                    .split(" ")
-                    .slice(0, 2)
-                    .map((n) => n[0])
-                    .join("")}
+                <div className="aspect-[4/3] w-full overflow-hidden bg-[#0F172A]">
+                  <img
+                    src={adv.image}
+                    alt={adv.name[lang]}
+                    className="h-full w-full object-cover grayscale transition duration-300 group-hover:scale-105 group-hover:grayscale-0"
+                  />
                 </div>
-                <h3 className="mt-4 font-serif text-lg font-semibold text-[#0F172A]">
-                  {adv.name[lang]}
-                </h3>
-                <p className="mt-1 text-xs font-medium text-[#B45309]">
-                  {adv.barCouncil[lang]}
-                </p>
-                <p className="mt-2.5 text-xs leading-relaxed text-slate-600">
-                  {adv.focus[lang]}
-                </p>
+                <div className="p-5">
+                  <h3 className="font-serif text-lg font-semibold text-[#0F172A]">
+                    {adv.name[lang]}
+                  </h3>
+                  <p className="mt-1 text-xs font-medium text-[#B45309]">
+                    {adv.barCouncil[lang]}
+                  </p>
+                  <p className="mt-2.5 text-xs leading-relaxed text-slate-600">
+                    {adv.focus[lang]}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
@@ -165,7 +167,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">
-                {lang === "en" ? "03 / Jurisdiction" : "03 / क्षेत्राधिकार"}
+                {lang === "en" ? "Jurisdiction" : "क्षेत्राधिकार"}
               </p>
               <h2 className="mt-1 font-serif text-2xl font-semibold text-[#0F172A] sm:text-3xl">
                 {lang === "en" ? "Areas of Practice" : "प्रमुख कार्य क्षेत्र"}
@@ -201,7 +203,7 @@ export default function HomePage() {
         <RevealSection className="grid gap-8 pt-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">
-              {lang === "en" ? "04 / Official Portals" : "04 / आधिकारिक पोर्टल"}
+              {lang === "en" ? "Official Portals" : "आधिकारिक पोर्टल"}
             </p>
             <h2 className="mt-1 font-serif text-2xl font-semibold text-[#0F172A]">
               {lang === "en"
