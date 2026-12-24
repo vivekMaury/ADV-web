@@ -133,7 +133,7 @@ export const ADVOCATES: AdvocateProfile[] = [
   },
   {
     id: "vicky-yadav",
-    image: "/advocates/vicky-yadav.svg",
+    image: "/advocates/vicky-yadav.jpg",
     name: {
       en: "Vicky Yadav",
       hi: "विक्की यादव",
