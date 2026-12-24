@@ -75,7 +75,7 @@ export const NAV_LINKS = [
 export const ADVOCATES: AdvocateProfile[] = [
   {
     id: "ashutosh-kumar-shukla",
-    image: "/advocates/ashutosh-kumar-shukla.svg",
+    image: "/advocates/ashutosh-kumar-shukla.jpg",
     name: {
       en: "Ashutosh Kumar Shukla",
       hi: "आशुतोष कुमार शुक्ला",

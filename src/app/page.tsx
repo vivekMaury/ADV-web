@@ -143,7 +143,7 @@ export default function HomePage() {
                   <img
                     src={adv.image}
                     alt={adv.name[lang]}
-                    className="h-full w-full object-cover grayscale transition duration-300 group-hover:scale-105 group-hover:grayscale-0"
+                    className="h-full w-full object-cover object-top grayscale transition duration-300 group-hover:scale-105 group-hover:grayscale-0"
                   />
                 </div>
                 <div className="p-5">
