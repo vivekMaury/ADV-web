@@ -59,7 +59,7 @@ export function DisclaimerGate() {
             <img
               src="/logo.png"
               alt="Sewa Legal Solutions"
-              className="h-11 w-11 shrink-0 rounded-full object-contain"
+              className="h-14 w-14 shrink-0 rounded-full object-contain"
             />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">

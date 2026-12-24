@@ -24,7 +24,7 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-40 h-[68px] w-full transition-colors duration-300 no-print ${
+      className={`sticky top-0 z-40 h-[72px] sm:h-[78px] w-full transition-colors duration-300 no-print ${
         scrolled
           ? "border-b border-slate-200/80 bg-[#F8FAFC]/85 backdrop-blur-md shadow-xs"
           : "border-b border-slate-200/60 bg-[#F8FAFC]/95"
@@ -39,7 +39,7 @@ export function Header() {
           <img
             src="/logo.png"
             alt="Sewa Legal Solutions"
-            className="h-10 w-10 shrink-0 rounded-full object-contain transition-transform duration-200 group-hover:scale-105"
+            className="h-12 w-12 sm:h-14 sm:w-14 shrink-0 rounded-full object-contain transition-transform duration-200 group-hover:scale-105"
           />
           <div className="leading-none">
             <span className="block font-serif text-[17px] font-bold tracking-tight text-[#0F172A] sm:text-xl">

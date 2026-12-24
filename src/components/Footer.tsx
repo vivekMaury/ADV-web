@@ -19,7 +19,7 @@ export function Footer() {
               <img
                 src="/logo.png"
                 alt="Sewa Legal Solutions"
-                className="h-9 w-9 shrink-0 rounded-full object-contain"
+                className="h-14 w-14 shrink-0 rounded-full object-contain"
               />
               <h2 className="font-serif text-lg font-semibold text-white">
                 {CHAMBER_INFO.name[lang]}
