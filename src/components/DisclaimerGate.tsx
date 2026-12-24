@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useSyncExternalStore } from "react";
-import { Scale } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { DISCLAIMER_TEXT, CHAMBER_INFO } from "@/data/content";
 
@@ -57,9 +56,11 @@ export function DisclaimerGate() {
       <div className="w-full max-w-2xl rounded-xl border border-slate-200 bg-slate-50 p-6 shadow-2xl sm:p-8">
         <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#D97706]">
-              <Scale className="h-5 w-5" aria-hidden="true" />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Sewa Legal Solutions"
+              className="h-11 w-11 shrink-0 rounded-full object-contain"
+            />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#B45309]">
                 {CHAMBER_INFO.name[lang]}

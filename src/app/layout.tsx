@@ -42,6 +42,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
     type: "website",
     url: "https://sewalegalsolutions.com",
@@ -50,6 +57,7 @@ export const metadata: Metadata = {
     description:
       "Serving you with excellence. Informational chambers directory for Sewa Legal Solutions at Chamber No. 15, Old Building, High Court, Allahabad.",
     locale: "en_IN",
+    images: ["/logo.png"],
   },
   twitter: {
     card: "summary",
@@ -65,6 +73,7 @@ const legalServiceJsonLd = {
   name: "Sewa Legal Solutions",
   slogan: "Serving you with excellence",
   url: "https://sewalegalsolutions.com",
+  logo: "https://sewalegalsolutions.com/logo.png",
   description:
     "Advocates practicing before the High Court of Judicature at Allahabad. Informational website compliant with Bar Council of India Rule 36.",
   areaServed: {
